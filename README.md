@@ -55,16 +55,6 @@ The dashboard provides insights into the following areas:
 - Sales by sub-category.
 - Identification of top-performing product categories.
 
-## 📷 Dashboard Preview
-
-### Main Dashboard
-
-![Super Store Dashboard](Screenshots/dashboard-overview.png)
-
-### Sales Trend Analysis
-
-![Sales Trend Analysis](Screenshots/sales-trends.png)
-
 ## 🎯 Key Learnings
 
 Through this project, I gained practical experience in:
